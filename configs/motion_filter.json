@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "fps": 30,
+  "reversal_lags_frames": [
+    1,
+    2,
+    3
+  ],
+  "minimum_reversal_cosine": -0.5,
+  "minimum_x_excursion_hand_lengths": 0.1,
+  "minimum_xy_excursion_hand_lengths": 0.12,
+  "minimum_x_excursion_pixels": 3.0,
+  "minimum_xy_excursion_pixels": 3.0,
+  "coherent_joints": 4,
+  "rejection_rapid_reversal_frames": 4,
+  "severe_excursion_hand_lengths": 0.3,
+  "rejection_severe_reversal_frames": 2,
+  "review_rapid_reversal_frames": 2,
+  "minimum_visible_joint_triplet_fraction": 0.55,
+  "flow_window_pixels": 21,
+  "flow_levels": 3,
+  "maximum_forward_backward_error_pixels": 1.5,
+  "image_mismatch_pixels": 5.0,
+  "image_mismatch_hand_lengths": 0.15,
+  "minimum_flow_confirmed_joints": 4,
+  "minimum_flow_mismatch_fraction": 0.5,
+  "minimum_confirmed_reversal_frames": 2,
+  "exclude_source_ids": []
+}
