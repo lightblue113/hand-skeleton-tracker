@@ -1,0 +1,35 @@
+{
+  "dataset_segment": "00000025",
+  "source_video_id": "BV153ZEYhECy",
+  "source_view": "unannotated keyboard/hand camera view",
+  "source_start_frame": 2250,
+  "source_end_frame_inclusive": 2330,
+  "source_fps": 30,
+  "frames": 81,
+  "width": 1920,
+  "height": 328,
+  "input_video": "demo.mp4",
+  "input_sha256": "3c9d5fdf32bf5d7c58e8fbeafd0358568772ec88b1ad87fc4745d2b4555b429d",
+  "note": "Dataset video segment without skeleton annotations; extraction runs directly on images without cached landmarks.",
+  "result_video": "demo_result.mp4",
+  "preview": "demo_preview.jpg",
+  "motion_evidence": "demo_motion.json",
+  "result_sha256": "de1e4b156fe1dec9e9c82773db75f10eab221bd92bdf7ed2531420de332bb17d",
+  "extraction": "fresh per-frame palm seeds; multicrop hand model, RTMPose fallback, sequence selection and bounded optical-flow recovery",
+  "cached_landmarks_used": false,
+  "mean_visible_joints_per_frame": 38.77777777777778,
+  "motion_filter_decision": "review_motion",
+  "included_by_current_filter_policy": true,
+  "output_size": {
+    "width": 1920,
+    "height": 328
+  },
+  "result_format": {
+    "width": 1920,
+    "height": 1050,
+    "fps": 30.0,
+    "frames": 81,
+    "duration": 2.7
+  },
+  "rendering_update": "Same verified per-frame pose rendered at native input size; no input scaling or letterboxing."
+}
