@@ -53,3 +53,14 @@ python -m hand_skeleton filter --output outputs/demo --policy configs/motion_fil
 - **`usable.jsonl`**：前两组合并，均为可用样本。
 
 阈值见 `configs/motion_filter.json`。筛选使用关节快速反向运动和图像光流证据，不改动源视频。
+
+## License
+
+[GNU General Public License v3.0](LICENSE).
+
+## Star History
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lightblue113/hand-skeleton-tracker/star-chart/star-chart-dark.svg">
+  <img alt="Star History" src="https://raw.githubusercontent.com/lightblue113/hand-skeleton-tracker/star-chart/star-chart-light.svg">
+</picture>

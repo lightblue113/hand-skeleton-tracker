@@ -1,0 +1,46 @@
+name: Star chart
+
+on:
+  schedule:
+    - cron: "0 6 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: star-chart
+
+jobs:
+  star-chart:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Switch to star-chart branch
+        run: |
+          git config user.name "shieldcn[bot]"
+          git config user.email "shieldcn[bot]@users.noreply.github.com"
+
+          chart_branch=$(git ls-remote --heads origin refs/heads/star-chart)
+          if [ -n "$chart_branch" ]; then
+            git fetch origin star-chart
+            git switch -C star-chart FETCH_HEAD
+          else
+            git switch --orphan star-chart
+          fi
+
+      - name: Render star chart
+        uses: jal-co/shieldcn@v1
+        with:
+          theme: violet
+          commit: false
+          output: star-chart.svg
+
+      - name: Commit and push
+        run: |
+          git add star-chart-dark.svg star-chart-light.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git commit -m "chore: update star chart [skip ci]"
+          git push origin star-chart
