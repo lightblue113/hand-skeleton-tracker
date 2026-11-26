@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hand-skeleton-pipeline"
+version = "0.1.0"
+description = "Hand-action videos to colored skeletons and motion-filtered manifests"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.26,<2", "opencv-python-headless>=4.8,<5", "Pillow>=10,<12",
+  "torch>=2.2,<3", "scipy>=1.11,<2", "onnxruntime>=1.19,<2",
+  "flatbuffers>=24,<26", "imageio-ffmpeg>=0.5,<1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<9"]
+
+[project.scripts]
+hand-skeleton = "hand_skeleton.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["hand_skeleton*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
